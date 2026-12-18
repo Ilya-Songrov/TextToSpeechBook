@@ -86,7 +86,6 @@ with tempfile.TemporaryDirectory() as temp_dir:
 
             with open(temp_path, "rb") as part:
                 output.write(part.read())
-            break
 
 # Зміна швидкості через FFmpeg
 if SPEED != 1.0:
