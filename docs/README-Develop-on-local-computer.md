@@ -6,7 +6,7 @@
 ```bash
 python3.10 -m venv ./venv
 source venv/bin/activate
-pip3.10 install pyttsx3==2.99
+pip3.10 install gTTS==2.5.4
 pip3.10 install PyPDF2==3.0.1
 pip3.10 freeze > requirements.txt
 deactivate
@@ -22,7 +22,8 @@ pip3.10 install -r requirements.txt
 
 #### How to run in terminal:
 ```bash
-python3.10 -m venv ./venv
 source venv/bin/activate
 python3.10 main.py
+deactivate
 ```
+
