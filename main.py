@@ -2,7 +2,7 @@ import pyttsx3, PyPDF2
 
 
 
-reader = PyPDF2.PdfReader(open("The-Choice-by-Edith-Eger.pdf", "rb"))
+reader = PyPDF2.PdfReader(open("books/Чарівна-Таємниця-жіночої-душі-Джон-ЕлдреджСтейсі-Елдредж.pdf", "rb"))
 text = " ".join(page.extract_text() for page in reader.pages)
 
 # Розбиваємо текст на рядки
