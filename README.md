@@ -1,4 +1,4 @@
-## BookTextToSpeech
+## TextToSpeechBook
 Convert book in PDF format to speech using Python.
 
 
