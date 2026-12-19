@@ -32,7 +32,7 @@ python3 main-venv-piper.py \
     --model ./piper-onnx/uk_UA-tetiana-high.onnx \
     --speed 2.8 \
     --volume 0.7 \
-    --silence 0.8 \
+    --silence 0.3 \
     --output ./books/Чарівна-Таємниця-жіночої-душі-Джон-ЕлдреджСтейсі-Елдредж.wav
 
 deactivate
