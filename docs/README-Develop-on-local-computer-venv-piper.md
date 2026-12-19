@@ -28,7 +28,7 @@ python3 -m piper_tts.download_voices # List voices with
 python3 -m piper_tts.download_voices uk_UA-tetiana-high --data-dir ./piper-onnx # download
 
 python3 main-venv-piper.py \
-    --pdf ./books/Чарівна-Таємниця-жіночої-душі-Джон-ЕлдреджСтейсі-Елдредж.pdf \
+    --input ./books/Чарівна-Таємниця-жіночої-душі-Джон-ЕлдреджСтейсі-Елдредж.pdf \
     --model ./piper-onnx/uk_UA-tetiana-high.onnx \
     --speed 2.8 \
     --volume 0.7 \
