@@ -61,6 +61,15 @@ ipython_config.py
 .python-version
 
 # Environments
+
+
+/venv-gTTS/
+/venv-orpheus/
+/venv-piper/
+/piper-onnx/uk_UA-tetiana-high.onnx.json
+/piper-onnx/uk_UA-tetiana-high.onnx
+
+
 .venv
 env/
 venv/

@@ -1,0 +1,5 @@
+
+
+
+# python3 -m piper_tts.download_voices # List voices with
+# python3 -m piper_tts.download_voices uk_UA-tetiana-high --data-dir ./piper-onnx # download
