@@ -130,6 +130,7 @@ temp/
 /piper-onnx/uk_UA-tetiana-high.onnx.json
 /piper-onnx/uk_UA-tetiana-high.onnx
 /books/*.wav
+/books/*.mp3
 
 
 
